@@ -34,7 +34,13 @@
   <symbol id="i-scope" viewBox="0 0 24 24"><path d="m4 14 12-6 2 4-12 6zM16 8l3-1.5M10 17l-2 4M9 18l5 3"/></symbol>
   <symbol id="i-profile" viewBox="0 0 24 24"><path d="M3 18 8 9l4 5 3-7 6 11M3 21h18"/></symbol>
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></symbol>
+  <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.01"/></symbol>
 </svg>
+
+<div class="ack-banner" id="ackBanner" role="note" aria-label="Acknowledgement" hidden>
+  <p>Inspired by <strong>Virtual Moon Atlas</strong>, by Christian Legrand and Patrick Chevalley: <a href="https://www.ap-i.net/avl/start" target="_blank" rel="noopener">www.ap-i.net/avl</a></p>
+  <button type="button" id="ackClose" class="ack-close" aria-label="Close this message" title="Close">&times;</button>
+</div>
 
 <header class="site-head">
   <span class="asterism" role="img" aria-label="Pleiades asterism"></span>
@@ -58,6 +64,7 @@
     <a href="https://astro.thgnetworks.com">Henderson Astronomy</a>
   </nav>
   <span class="spacer"></span>
+  <button id="ackShow" class="theme-toggle" type="button" aria-label="Show the Virtual Moon Atlas message" title="Show the Virtual Moon Atlas message" hidden><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg></button>
   <button id="fontDown" class="theme-toggle txt-btn" type="button" aria-label="Decrease text size" title="Decrease text size"><span aria-hidden="true">A&minus;</span></button>
   <button id="fontUp" class="theme-toggle txt-btn" type="button" aria-label="Increase text size" title="Increase text size"><span aria-hidden="true">A+</span></button>
   <button id="tFullscreen" class="theme-toggle" type="button" aria-pressed="false" aria-label="Full screen" title="Full screen (Esc to leave)"><svg class="ico" aria-hidden="true"><use href="#i-full"/></svg></button>

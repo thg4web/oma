@@ -1548,6 +1548,23 @@
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") splashHide(); });
   })();
 
+  /* ---- acknowledgement banner: Virtual Moon Atlas address at the top. The x closes it (remembered in this
+     browser) and the info icon in the masthead brings it back ---- */
+  (function () {
+    var b = $("ackBanner"), show = $("ackShow");
+    if (!b || !show) return;
+    function setAck(on) {
+      b.hidden = !on; show.hidden = on;
+      document.body.classList.toggle("ack-on", on);
+      lsSet("oma-ack-closed", on ? "0" : "1");
+      window.dispatchEvent(new Event("resize"));
+    }
+    var on = lsGet("oma-ack-closed", "") !== "1";
+    b.hidden = !on; show.hidden = on; document.body.classList.toggle("ack-on", on);
+    $("ackClose").addEventListener("click", function () { setAck(false); });
+    show.addEventListener("click", function () { setAck(true); });
+  })();
+
   /* ---- glossary: short original definitions (data/glossary/glossary.json), a tree of terms with previous and next ---- */
   var GL = { list: null, idx: 0 };
   function glShow(i) {

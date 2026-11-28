@@ -462,3 +462,20 @@ dialog.glossary::backdrop { background: rgba(0, 0, 0, 0.6); }
 .enc-body h3 { font-family: "Audiowide", "Arial Narrow", sans-serif; font-weight: 400; color: var(--accent); font-size: 1rem; margin: 1.2rem 0 0.3rem; }
 .enc-body h4 { margin: 0.8rem 0 0; font-size: 0.92rem; font-weight: 600; color: var(--ink); }
 .enc-body p { font-size: 0.88rem; color: var(--ink-dim); margin: 0.2rem 0 0; }
+
+/* ---- acknowledgement banner (Virtual Moon Atlas) above the masthead, closed with the x ---- */
+body.ack-on { grid-template-rows: auto auto auto minmax(0, 1fr) auto; }
+.ack-banner {
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.3rem 0.5rem 0.3rem clamp(0.75rem, 2vw, 1.25rem);
+  background: var(--panel-2); border-bottom: 1px solid var(--line);
+  font-size: 0.82rem; color: var(--ink-dim);
+}
+.ack-banner p { flex: 1; margin: 0; text-align: center; }
+.ack-banner strong { font-weight: 600; color: var(--ink); }
+.ack-close {
+  flex: none; width: 1.8rem; height: 1.8rem; display: grid; place-items: center;
+  background: none; border: 0; border-radius: 6px; cursor: pointer;
+  font-size: 1.25rem; line-height: 1; color: var(--ink-dim);
+}
+.ack-close:hover { color: var(--ink); background: var(--panel); }
